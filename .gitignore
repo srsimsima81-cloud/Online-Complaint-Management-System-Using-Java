@@ -1,0 +1,99 @@
+# ==========================
+# Java Compiled Files
+# ==========================
+
+*.class
+*.jar
+*.war
+*.ear
+
+
+# ==========================
+# Build Output
+# ==========================
+
+bin/
+build/
+out/
+target/
+
+
+# ==========================
+# VS Code Files
+# ==========================
+
+.vscode/
+*.code-workspace
+
+
+# ==========================
+# IntelliJ IDEA
+# ==========================
+
+.idea/
+*.iml
+
+
+# ==========================
+# Eclipse
+# ==========================
+
+.classpath
+.project
+.settings/
+
+
+# ==========================
+# Operating System Files
+# ==========================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
+logs/
+
+
+# ==========================
+# Temporary Files
+# ==========================
+
+*.tmp
+*.temp
+*.bak
+~*
+
+
+# ==========================
+# Runtime Generated Data
+# ==========================
+
+# Ignore generated runtime files
+# Uncomment if you don't want sample data uploaded
+
+# data/users.txt
+# data/complaints.txt
+
+
+# ==========================
+# Java Package Files
+# ==========================
+
+*.class
+
+
+# ==========================
+# OS Cache
+# ==========================
+
+.cache/
